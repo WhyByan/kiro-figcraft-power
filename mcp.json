@@ -1,0 +1,17 @@
+
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "figcraft": {
+      "type": "stdio",
+      "command": "C:/Program Files/ArtCraft/FigCraft/figcraft-cli.exe",
+      "args": [
+        "mcp",
+        "--automation-read-root",
+        "C:/Users/abyan/OneDrive/Documents/ArtCraft/Agents/FigCraft",
+        "--automation-write-root",
+        "C:/Users/abyan/OneDrive/Documents/ArtCraft/Agents/FigCraft"
+      ]
+    }
+  }
+}
