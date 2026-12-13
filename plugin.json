@@ -1,0 +1,22 @@
+
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kiro-figcraft-power",
+  "version": "1.0.0",
+  "description": "Connect Kiro to FigCraft for AI-assisted UI design, editing, component creation, design systems and prototyping.",
+  "author": {
+    "name": "WhyByan"
+  },
+  "repository": "https://github.com/WhyByan/kiro-figcraft-power",
+  "keywords": [
+    "figcraft",
+    "ui design",
+    "ux design",
+    "design system",
+    "prototyping",
+    "wireframe",
+    "components",
+    "mcp"
+  ]
+}
+
