@@ -4,8 +4,11 @@
   "mcpServers": {
     "figcraft": {
       "type": "stdio",
-      "command": "C:/Program Files/ArtCraft/FigCraft/figcraft-cli.exe",
-      "args": ["mcp"]
+      "command": "cmd.exe",
+      "args": [
+        "/c",
+        "\"C:\\Program Files\\ArtCraft\\FigCraft\\figcraft-cli.exe\" mcp --automation-read-root \"C:\\Users\\abyan\\OneDrive\\Documents\\ArtCraft\\Agents\\FigCraft\" --automation-write-root \"C:\\Users\\abyan\\OneDrive\\Documents\\ArtCraft\\Agents\\FigCraft\""
+      ]
     }
   }
 }
