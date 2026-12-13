@@ -1,7 +1,6 @@
-
 ---
 name: figcraft-design
-description: Create, edit, inspect and improve UI designs, reusable components, design systems, wireframes and prototypes using FigCraft MCP.
+description: Use FigCraft MCP for UI design, components, design systems, and prototyping.
 ---
 
 # FigCraft Design Workflow
